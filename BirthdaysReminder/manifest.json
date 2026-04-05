@@ -1,0 +1,9 @@
+{
+    "Name": "BirthdaysReminder",
+    "Author": "TrueYahir",
+    "Version": "1.0.0",
+    "Description": "Reminds you of a villager's birthday",
+    "UniqueID": "TrueYahir.BirthdaysReminder",
+    "EntryDll": "BirthdaysReminder.dll",
+    "MinimumApiVersion": "4.0.0"
+}
